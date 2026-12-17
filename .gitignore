@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+release/
+out/
+
+# logs & caches
+*.log
+npm-debug.log*
+.npm/
+.eslintcache
+*.tsbuildinfo
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,14 @@
+/*
+ Chinese (Simplified) is the source language of DogSC.
+ `AppLocalization.localizedString(_:)` passes `value: key` to `Bundle.localizedString`,
+ so identity mappings (`"A" = "A";`) are redundant and omitted here.
+ Only keep disambiguated keys whose display text intentionally differs from the key.
+*/
+
+"时间线显示 · 画面" = "画面";
+"开关状态 · 开启" = "开启";
+"开关状态 · 关闭" = "关闭";
+"轨道状态 · 显示" = "显示";
+"轨道状态 · 隐藏" = "隐藏";
+"预览状态 · %@，%@" = "%@，%@";
+"开始录制（窗口选择）" = "开始录制";
